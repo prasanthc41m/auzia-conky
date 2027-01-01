@@ -2,6 +2,7 @@
 #
 sudo dnf install conky -y
 sudo apt install conky -y
+pip install feedparser --break-system-packages
 cd /tmp/ && rm -rf auzia-conky && /tmp/conky-start.desktop && /usr/share/applications/conky-start.desktop && /usr/share/applications/conky-start.desktop
 git clone https://github.com/prasanthc41m/auzia-conky.git
 cd auzia-conky
